@@ -2,9 +2,11 @@
 
 Détection du logo Starbucks dans des images : entraînement d'un modèle YOLOv5, puis conversion en TensorFlow Lite pour une application Android.
 
+Mémoire de master professionnel en Data Science d'Adel Sidi M'Hamed (Faculté des Sciences de Bizerte, Université de Carthage, 2021/2022), réalisé en stage chez MarkomWeb.
+
 ## Méthode
 
-1. **Préparation des images** : égalisation d'histogramme et filtre de mode.
+1. **Préparation des données** : 432 images collectées et étiquetées à la main, égalisation d'histogramme et filtre de mode.
 2. **Entraînement** à partir de `yolov5s6` : 150 époques avec 12 couches gelées, puis 100 époques d'ajustement fin.
 3. **Conversion** en TensorFlow Lite (FP16, 23,6 Mo).
 4. **Intégration** dans une application Android.
@@ -22,7 +24,6 @@ Le jeu de test est très petit et ne contient qu'une seule classe de logo : ces 
 
 - `modèle.ipynb` : préparation, entraînement, évaluation et conversion (Google Colab)
 - `Rapport v_final.pdf`, `Résumé.pdf` et `Presentation.pptx` : documents du projet
-- [Code source de l'application Android](https://drive.google.com/drive/folders/1zm-sZ4p71ZoClDflOqsmlNCXqKvqVpS3?usp=share_link) (Google Drive)
 
 ## Crédits
 
