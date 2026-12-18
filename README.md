@@ -1,30 +1,30 @@
-# Détection de logos avec YOLOv5 sur mobile
+# Logo detection with YOLOv5 on mobile
 
-Détection du logo Starbucks dans des images : entraînement d'un modèle YOLOv5, puis conversion en TensorFlow Lite pour une application Android.
+Detecting the Starbucks logo in images: training a YOLOv5 model, then converting it to TensorFlow Lite for an Android application.
 
-Mémoire de master professionnel en Data Science d'Adel Sidi M'Hamed (Faculté des Sciences de Bizerte, Université de Carthage, 2021/2022), réalisé en stage chez MarkomWeb.
+Professional master's thesis in Data Science by Adel Sidi M'Hamed (Faculty of Sciences of Bizerte, University of Carthage, 2021/2022), carried out during an internship at MarkomWeb.
 
-## Méthode
+## Method
 
-1. **Préparation des données** : 432 images collectées et étiquetées à la main, égalisation d'histogramme et filtre de mode.
-2. **Entraînement** à partir de `yolov5s6` : 150 époques avec 12 couches gelées, puis 100 époques d'ajustement fin.
-3. **Conversion** en TensorFlow Lite (FP16, 23,6 Mo).
-4. **Intégration** dans une application Android.
+1. **Data preparation**: 432 images collected and labeled by hand, histogram equalization and mode filter.
+2. **Training** from `yolov5s6`: 150 epochs with 12 frozen layers, then 100 epochs of fine-tuning.
+3. **Conversion** to TensorFlow Lite (FP16, 23.6 MB).
+4. **Integration** into an Android application.
 
-## Résultats
+## Results
 
-| Jeu | Images | Précision | Rappel | mAP@0.5 | mAP@0.5:0.95 |
+| Set | Images | Precision | Recall | mAP@0.5 | mAP@0.5:0.95 |
 |---|---|---|---|---|---|
-| Validation | 71 | 0,986 | 1,000 | 0,995 | 0,847 |
-| Test | 7 | 0,992 | 1,000 | 0,995 | 0,828 |
+| Validation | 71 | 0.986 | 1.000 | 0.995 | 0.847 |
+| Test | 7 | 0.992 | 1.000 | 0.995 | 0.828 |
 
-Le jeu de test est très petit et ne contient qu'une seule classe de logo : ces scores restent à confirmer sur plus d'images.
+The test set is very small and contains only one logo class: these scores still need to be confirmed on more images.
 
-## Contenu
+## Contents
 
-- `modèle.ipynb` : préparation, entraînement, évaluation et conversion (Google Colab)
-- `Rapport v_final.pdf`, `Résumé.pdf` et `Presentation.pptx` : documents du projet
+- `modèle.ipynb`: preparation, training, evaluation and conversion (Google Colab)
+- `Rapport v_final.pdf` (report), `Résumé.pdf` (summary) and `Presentation.pptx`: project documents, in French
 
-## Crédits
+## Credits
 
-[YOLOv5](https://github.com/ultralytics/yolov5), par Ultralytics.
+[YOLOv5](https://github.com/ultralytics/yolov5), by Ultralytics.
